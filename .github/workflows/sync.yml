@@ -13,7 +13,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install octodiary
+      - run: pip install octodiary requests aiohttp
+      
       - env:
           MESH_TOKEN: ${{ secrets.MESH_TOKEN }}
         run: python sync.py
